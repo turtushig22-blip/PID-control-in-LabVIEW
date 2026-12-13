@@ -18,11 +18,12 @@ The LED responds quickly to changes in drive. Differentiating the sensor reading
 <img width="70%" alt="image" src="https://github.com/user-attachments/assets/f883b026-b056-4580-a5b1-9c1a19e1241a" />
  <br>Measured LED illuminance rises toward the 200 lux setpoint under PI control and levels off near the target. The front panel reads 200.175 lux at the instant shown. 
 
-<!-- If you include the LabVIEW VI, link to it here and specify the LabVIEW version and DAQ software used. -->
-
 ### Ping-pong ball levitation
 A fan blows air upward beneath a ping-pong ball. The ball floats when the upward force from the moving air balances its weight. Increasing the fan speed gives the ball more lift and makes it rise. Reducing the fan speed lets gravity pull it lower. The goal of the experiment was to hold the ball at a chosen height by adjusting the fan as the ball moved.
 
 We first tried LabVIEW’s built-in PID VI, then built our own controller to regulate the fan. On each pass through the loop, LabVIEW reads the ball’s position from a motion sensor and compares it with the target. If the ball falls below the target, the controller calls for more airflow. If it rises above the target, the controller calls for less.
-<!-- Insert the ball levitation video here. -->
+
+https://github.com/user-attachments/assets/af989621-a38d-4f0b-8cad-4ddfd4e249c4
+
+
 Video 1. A ping-pong ball floats in the fan’s airstream while the custom LabVIEW PID controller adjusts fan drive using position feedback.
